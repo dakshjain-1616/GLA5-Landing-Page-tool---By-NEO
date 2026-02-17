@@ -1,0 +1,28 @@
+{
+  "product_name": "aquafina",
+  "tagline": "drink to refresh",
+  "description": "it is a mineral water company which sells water from the himalays | everyday users. it is qqualit water at cheaper prices. calming and refershing.",
+  "hero_headline": "refresh , revolutionize and rejoice",
+  "hero_subheading": "it is a mineral water company which sells water from the himalays Built for teams who need to ship fast.",
+  "hero_badge": "Now Available",
+  "cta_headline": "Get Started Today",
+  "cta_subheading": "Join teams already using this product. Get started in minutes.",
+  "accent_color_1": "#4f6ef7",
+  "accent_color_2": "#8b5cf6",
+  "active_theme": "midnight_pro",
+  "last_updated": "2026-02-17T11:45:41.372436",
+  "interview_context": [
+    {
+      "question": "Who is your primary target audience? (e.g., technical founders, CTOs, startup teams)",
+      "answer": "everyday users"
+    },
+    {
+      "question": "What makes your product unique or different from alternatives? What's your key competitive advantage?",
+      "answer": "it is qqualit water at cheaper prices"
+    },
+    {
+      "question": "What problem does your product solve? What tone should the landing page have? (e.g., bold and fast, professional and trustworthy)",
+      "answer": "calming and refershing"
+    }
+  ]
+}

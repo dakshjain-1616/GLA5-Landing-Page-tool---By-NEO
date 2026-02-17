@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual Environment
+venv/
+env/
+ENV/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Generated artifacts (build outputs)
+index.html
+audit_report.json
+data/
+
+# Logs
+*.log
+console_summary.txt
+COMPLETION_SUMMARY.txt
+
+# Temporary files
+*.tmp
+*.bak
+*.backup
